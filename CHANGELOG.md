@@ -1,5 +1,18 @@
 # Norma changelog
 
+## 2026-12-06-2212 — 2026-12-06
+
+- Egyszerűbb azonosítás: az 1. lépésben egyetlen mező van. Illeszd be, amit az ügyfél küldött (e-mail, üzenet, cikkszámlista vagy kép), és a benne lévő cikkszámok rögtön megjelennek a darabszámmal együtt, bejelölve. Kitölteni semmit nem kell: a tengely, az oldal, a típus és az évjárat mezői megszűntek.
+- Minden cikkszám mellett ott a saját webshopunk szerinti neve és képe, hogy lásd, valóban a kért alkatrész-e. Ha azt írja, „a saját webshop nem ismeri”, nézd meg, tényleg cikkszám-e (például nem rendelésszám). A **Listára és tovább** a bejelölteket a keresési listára teszi, és a Keresés lépésre visz.
+- Cikkszám nélkül kért alkatrésznél („első féktárcsa a TGX-re”) az alkatrész sorában keresheted ki a számot: **Google**, **Google Lens** és a katalógusgombok (partslink24, 7zap, Diesel Technic, Inter Cars, Sampa; a gomb a VIN-t a vágólapra teszi). A **Korábban** alatt az látszik, amit ugyanilyen járműre már kerestünk. A megtalált számot írd a sorba, és a darabszámmal együtt a cikkszámok közé kerül.
+- Fotó: a beillesztett képet a **Keresés Google Lensszel** gomb új lapon a Google Lensben keresi meg. A kép csak erre a gombra kerül a Google-höz. A talált számot te hozod vissza a Normába.
+- A TecDoc-megfelelők egyszerűbbek: a cikkszám sorában a **Megfelelők** gomb, pipálás, és a kijelöltek új sorként a cikkszámok közé kerülnek. Nincs külön gyártóválasztás és „ellenőriztem” pipa.
+- A keresési lista első sora lehet fejléc (például **Cikkszám; Gyártó; Mennyiség**), és ekkor az oszlopok bármilyen sorrendben jöhetnek. Az Excelből mentett lista így átalakítás nélkül beilleszthető vagy importálható.
+- Az exportált Excel- és CSV-fájlok neve az összehasonlítás dátuma és időpontja (például norma-2026-12-06-1430-versenytarsak.xlsx), így könnyebb megtalálni őket a Letöltések mappában.
+- Javítás: a keresési listába importált CSV ékezetes betűi akkor is jól jelennek meg, ha az Excel sima CSV-ként mentette. Ha a listán már vannak tételek, a Norma importálás előtt rákérdez, mert a fájl lecseréli őket.
+- Javítás: ha a Norma egy pillanatra nem válaszol, az oldal nem vált át rögtön a „Csatlakozás…” képernyőre, így a beillesztett képek és a beállított szűrők megmaradnak. A kapcsolódási hibák angol helyett magyarul jelennek meg.
+- Javítás: a kérésben szereplő jármű gyártmánya nem kerül többé a cikkszámok mellé gyártóként. Eddig például egy MAN-es kérésben egy Textar-szám is MAN gyártóval került a listára, és ilyenkor a webshopok ára kimaradhatott.
+
 ## 2026-11-22-2141 — 2026-11-22
 
 - Új felépítés: a munka három lépés, **Azonosítás**, **Keresés** és **Összevetés**. A lap tetején lévő lépéssor mindegyikről mutatja a legfontosabbat (hol tart, mi hiányzik, mennyi van kész); rákattintva bármikor átválthatsz, és semmi nem vész el. A Norma most a teljes képernyőszélességet használja.
