@@ -1,5 +1,13 @@
 # Norma changelog
 
+## 2026-12-16-2244 — 2026-12-16
+
+- Stabilabb keresés: egyszerre legfeljebb hat webshopban fut keresés, a többi sorban áll („Sorban áll”). A gép így nem terhelődik túl, és ritkábban akad el egy oldal betöltése vagy egy bejelentkezés. Minden webshop együtt halad végig a listán.
+- Ha egy keresés nem sikerül, a Norma azonnal még egyszer megpróbálja.
+- Egy-egy hiba már nem állítja le az egész összehasonlítást. Egy webshop csak akkor marad ki a futás hátralévő részéből, ha bejelentkezés kell hozzá, vagy háromszor egymás után nem sikerült a keresés. Az összehasonlítás csak akkor áll le, ha a webshopok több mint 30%-ával ez történik.
+- Ha egy cikkszámra túl sok a találat, a Norma ezt külön jelzi („Túl sok találat”), és nem számít hibának. Ilyenkor pontosabb, teljes cikkszámmal érdemes keresni.
+- Ha egy webshop nem válaszol időben a bejelentkezéskor, a Norma ezt írja ki a „lejárt munkamenet” helyett, és a mentett jelszó használható marad a következő keresésnél.
+
 ## 2026-12-06-2212 — 2026-12-06
 
 - Egyszerűbb azonosítás: az 1. lépésben egyetlen mező van. Illeszd be, amit az ügyfél küldött (e-mail, üzenet, cikkszámlista vagy kép), és a benne lévő cikkszámok rögtön megjelennek a darabszámmal együtt, bejelölve. Kitölteni semmit nem kell: a tengely, az oldal, a típus és az évjárat mezői megszűntek.
