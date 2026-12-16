@@ -1,5 +1,11 @@
 # Norma changelog
 
+## 2026-12-17-0112 — 2026-12-16
+
+- Opoltrans: ha korlátozza a kereséseket, a Norma addig pihenteti és folytatja, amíg a pihenő után újra válaszol, így a lista végéig eljut.
+- A lassabb webshopok (például a Bárdi) előbb kapnak sorra, így a teljes összehasonlítás hamarabb végez.
+- Ha egy webshop egy kódnál nem a megszokott formában mutatja a találatot, a Norma ezt egyszerűen jelzi, a többi eredményt ez nem érinti.
+
 ## 2026-12-17-0017 — 2026-12-16
 
 - Keresés közben nem alszik el a gép: amíg egy összehasonlítás fut vagy sorban áll, a Norma ébren tartja a gépet, és a képernyő is bekapcsolva marad. A fedél lecsukása vagy a bekapcsológomb továbbra is altatja a gépet.
