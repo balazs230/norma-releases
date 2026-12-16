@@ -1,5 +1,13 @@
 # Norma changelog
 
+## 2026-12-17-0017 — 2026-12-16
+
+- Keresés közben nem alszik el a gép: amíg egy összehasonlítás fut vagy sorban áll, a Norma ébren tartja a gépet, és a képernyő is bekapcsolva marad. A fedél lecsukása vagy a bekapcsológomb továbbra is altatja a gépet.
+- Ha a gép mégis elalszik, vagy megszakad az internet, a félbemaradt kereséseket a Norma rövid szünet után újra elvégzi, és ezek nem számítanak a webshop hibájának.
+- Ha egy webshop átmenetileg korlátozza a kereséseket (például az Opoltrans), a Norma néhány percre pihenteti, a többi webshop közben halad tovább, aztán folytatja.
+- Inter Cars, HIFI FILTER, Materom: alvás után a Norma újra használja a webshop már nyitott ablakát, és nem akad el.
+- Jarex: a Norma újra felismeri, ha egy cikkszámra nincs találat (a Jarex megváltoztatta ezt az oldalát).
+
 ## 2026-12-16-2244 — 2026-12-16
 
 - Stabilabb keresés: egyszerre legfeljebb hat webshopban fut keresés, a többi sorban áll („Sorban áll”). A gép így nem terhelődik túl, és ritkábban akad el egy oldal betöltése vagy egy bejelentkezés. Minden webshop együtt halad végig a listán.
